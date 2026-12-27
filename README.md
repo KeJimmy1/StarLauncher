@@ -1,6 +1,6 @@
 # StarLauncher
 
-面向 Windows 的 Minecraft: Java Edition 启动器，采用自然清新的浅色界面，并提供中英双语标签。
+面向 Windows 的我的世界启动器； Minecraft: Java Edition 启动器，采用自然清新的浅色界面，并提供中英双语标签。
 
 A Windows Minecraft: Java Edition launcher with a light, nature-inspired interface and bilingual Chinese/English labels.
 
